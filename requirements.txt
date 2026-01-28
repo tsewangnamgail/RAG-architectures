@@ -1,0 +1,43 @@
+# Jupyter
+ipykernel
+ipywidgets
+
+# LangChain core
+langchain
+langchain-core
+langchain-community
+langgraph
+
+# LLM
+langchain-groq
+
+# Embeddings (FREE, local)
+langchain-huggingface
+sentence-transformers
+
+# Vector DB
+chromadb
+
+# Document loaders
+pypdf
+pymupdf
+
+# Vision / Images
+pillow
+opencv-python
+
+# Transformers / CLIP
+transformers
+accelerate
+
+# ML utilities
+scikit-learn
+tqdm
+
+# Utilities
+python-dotenv
+typesense
+
+# ML stack (PINNED to avoid crashes)
+numpy<2
+torch<2.3
